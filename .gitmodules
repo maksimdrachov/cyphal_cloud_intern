@@ -1,0 +1,3 @@
+[submodule "pycyphal"]
+	path = pycyphal
+	url = git@github.com:OpenCyphal/pycyphal.git
